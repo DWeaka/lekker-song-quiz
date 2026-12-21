@@ -4,14 +4,14 @@
 
 <br>
 
-[![Download](https://img.shields.io/badge/Download-Lekker--Song--Quiz.apk-ffd23f?style=for-the-badge&logo=android&logoColor=white&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz.apk)
+[![Download](https://img.shields.io/badge/Download-with%20songs%20built%20in-ffd23f?style=for-the-badge&logo=android&logoColor=white&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.apk)
 &nbsp;
 [![Version](https://img.shields.io/github/v/release/DWeaka/lekker-song-quiz?style=for-the-badge&label=version&color=2cf59a&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest)
 &nbsp;
 [![Android](https://img.shields.io/badge/Android-8%2B%20%7C%20Android%20Auto-00bedc?style=for-the-badge&labelColor=03251a)](#-install)
 
 **The road-trip music quiz for your phone and your car screen.**<br>
-Hear a few seconds of a song, shout the answer, and tap who got it first. It uses your own music and works offline.
+Hear a few seconds of a song, shout the answer, and tap who got it first. The songs are built in, and it works offline.
 
 [Install](#-install) · [In the car](#-in-the-car) · [How to play](#-how-to-play) · [Themes](#-themes) · [Resolutions](#-resolutions)
 
@@ -23,13 +23,12 @@ Hear a few seconds of a song, shout the answer, and tap who got it first. It use
 
 ## 📲 Install
 
-1. **On your Android phone, download [`Lekker-Song-Quiz.apk`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz.apk)** (about 7 MB) and open it.
+1. **On your Android phone, download [`Lekker-Song-Quiz-with-music.apk`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.apk)** (about 1.6 GB, so use Wi-Fi) and open it. This page is private: sign in to GitHub in the phone's browser first.
    If the phone asks, allow your browser to install apps. If Play Protect warns you, tap **More details → Install anyway**.
-2. **Open Lekker Song Quiz once.** It makes an empty folder for every theme.
-3. **Add your music.** Plug the phone into a PC, choose **File transfer** on the phone, and open:<br>
-   `Internal storage › Android › data › com.lkrgames.lekkersongquiz › files › Music`<br>
-   Copy MP3s into the theme folders, for example `Mixed Hits › Road Trip`. Files named `Artist - Title.mp3` work best.
-4. **Open the app again and tap New game.** Pick a theme, choose who's playing, and start.
+2. **Open Lekker Song Quiz once.** The first time, it unpacks the songs: this takes a few minutes and needs about 3.5 GB free. If installing fails, uninstall the old Lekker Song Quiz first.
+3. *(Optional)* **Add more music** by plugging the phone into a PC (**File transfer**) and copying MP3s into a theme folder in<br>
+   `Internal storage › Android › data › com.lkrgames.lekkersongquiz › files › Music`, for example `Mixed Hits › Road Trip`.
+4. **Tap New game.** Pick a theme, choose who's playing, and start.
 
 > [!TIP]
 > About 50 songs per theme is plenty for many games. Each round uses a different song.
