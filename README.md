@@ -23,9 +23,9 @@ Hear a few seconds of a song, shout the answer, and tap who got it first. The so
 
 ## 📲 Install
 
-1. **On your Android phone, download [`Lekker-Song-Quiz-with-music.apk`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.apk)** (about 1.6 GB, so use Wi-Fi) and open it. This page is private: sign in to GitHub in the phone's browser first.
+1. **On your Android phone, download [`Lekker-Song-Quiz-with-music.apk`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.apk)** (about 1 GB, so use Wi-Fi) and open it. This page is private: sign in to GitHub in the phone's browser first.
    If the phone asks, allow your browser to install apps. If Play Protect warns you, tap **More details → Install anyway**.
-2. **Open Lekker Song Quiz once.** The first time, it unpacks the songs: this takes a few minutes and needs about 3.5 GB free. If installing fails, uninstall the old Lekker Song Quiz first.
+2. **Open Lekker Song Quiz once.** The first time, it unpacks the songs: this takes a few minutes and needs about 2.5 GB free. If installing fails, uninstall the old Lekker Song Quiz first.
 3. *(Optional)* **Add more music** by plugging the phone into a PC (**File transfer**) and copying MP3s into a theme folder in<br>
    `Internal storage › Android › data › com.lkrgames.lekkersongquiz › files › Music`, for example `Mixed Hits › Road Trip`.
 4. **Tap New game.** Pick a theme, choose who's playing, and start.
@@ -51,7 +51,7 @@ The quiz runs on any Android Auto car screen. Because it isn't from the Play Sto
 - **Score:** tap who got the **title** and who got the **artist**. Each answer goes to whoever said it first, so there are no draws.
 - **Win:** after the last round, the player with the most points wins. Play 1 to 6 players, each with their own colour.
 
-Artist themes only score the title. Guess the TV Show and Guess the Cartoon score the name of the show.
+Artist themes only score the title. In **Movies & TV** you guess the movie, show or cartoon the song is from: the reveal shows its poster, with the song underneath. After the reveal the song plays on; ⏮ starts it from the beginning.
 
 ## 🎨 Themes
 
