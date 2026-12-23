@@ -4,7 +4,7 @@
 
 <br>
 
-[![Download](https://img.shields.io/badge/Download-with%20songs%20built%20in-ffd23f?style=for-the-badge&logo=android&logoColor=white&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.zip)
+[![Download](https://img.shields.io/badge/Download-with%20songs%20built%20in-ffd23f?style=for-the-badge&logo=android&logoColor=white&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz.zip)
 &nbsp;
 [![Version](https://img.shields.io/github/v/release/DWeaka/lekker-song-quiz?style=for-the-badge&label=version&color=2cf59a&labelColor=03251a)](https://github.com/DWeaka/lekker-song-quiz/releases/latest)
 &nbsp;
@@ -23,8 +23,8 @@ Hear a few seconds of a song, shout the answer, and tap who got it first. The so
 
 ## 📲 Install
 
-1. **On your Android phone, download [`Lekker-Song-Quiz-with-music.zip`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz-with-music.zip)** (about 1 GB, so use Wi-Fi). This page is private: sign in to GitHub in the phone's browser first.
-2. **Open the zip and install the app.** In **My Files › Downloads**, tap the zip and choose **Extract**, then open the new folder and tap `Lekker-Song-Quiz-with-music.apk`.
+1. **On your Android phone, download [`Lekker-Song-Quiz.zip`](https://github.com/DWeaka/lekker-song-quiz/releases/latest/download/Lekker-Song-Quiz.zip)** (about 1 GB, so use Wi-Fi). This page is private: sign in to GitHub in the phone's browser first.
+2. **Open the zip and install the app.** In **My Files › Downloads**, tap the zip and choose **Extract**, then open the new folder and tap `Lekker Song Quiz.apk`.
    If the phone asks, allow **My Files** to install apps. If Play Protect warns you, tap **More details → Install anyway**. You can delete the zip and the folder afterwards.
 3. **Open Lekker Song Quiz once.** The first time, it unpacks the songs: this takes a few minutes and needs about 2.5 GB free. If installing fails, uninstall the old Lekker Song Quiz first.
 4. *(Optional)* **Add more music** by plugging the phone into a PC (**File transfer**) and copying MP3s into a theme folder in<br>
