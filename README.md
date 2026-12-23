@@ -56,7 +56,7 @@ Artist themes only score the title. In **Movies & TV** you guess the movie, show
 
 ## 🎨 Themes
 
-47 themes in 5 categories. Every theme has its own colours.
+49 themes in 6 categories. The game is grey and green, and every theme adds a touch of its own colour.
 
 | Category | Themes |
 |---|---|
