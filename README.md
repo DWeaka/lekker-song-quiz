@@ -13,13 +13,19 @@
 **The road-trip music quiz for your phone and your car screen.**<br>
 Hear a few seconds of a song, shout the answer, and tap who got it first. The songs are built in, and it works offline.
 
-[Install](#-install) · [In the car](#-in-the-car) · [How to play](#-how-to-play) · [Themes](#-themes) · [Resolutions](#-resolutions)
+[Tutorials](#-tutorials) · [Install](#-install) · [In the car](#-in-the-car) · [How to play](#-how-to-play) · [Themes](#-themes) · [Resolutions](#-resolutions)
 
 </div>
 
 <br>
 
 <img src=".github/assets/phones.jpg" alt="Categories, a decade theme, scoring and the winner on a phone" width="100%">
+
+## 🎬 Tutorials
+
+<a href="https://github.com/DWeaka/lekker-song-quiz/blob/main/.github/assets/tutorial-phone.mp4"><img src=".github/assets/tutorial-phone.jpg" alt="Video: how to play on the phone" width="100%"></a>
+
+**How to play on the phone** (1:14): pick a theme, listen, reveal the answer, and see who gets the points. Tap the picture to watch.
 
 ## 📲 Install
 
