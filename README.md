@@ -60,7 +60,8 @@ Artist themes only score the title. In **Movies & TV** you guess the movie, show
 
 | Category | Themes |
 |---|---|
-| **Mixed Hits** | Songs Everyone Knows, One-Hit Wonders, TikTok Viral Songs, Love Songs, Lekker Local, Wedding Dance Floor, Road Trip |
+| **Mixed Hits** | Songs Everyone Knows, One-Hit Wonders, TikTok Viral Songs, Love Songs, Wedding Dance Floor, Road Trip |
+| **Lekker Afrikaans** | Afrikaans hits from the 2000s, 2010s and 2020s |
 | **Decades** | 70s, 80s, 90s, 2000s, 2010s and 2020s hits |
 | **Movies & TV** | Guess the Movie, Guess the Cartoon, Guess the TV Show, Disney Songs |
 | **Genres** | Rap & Hip Hop, Rock Classics, Dance & EDM, Country |
@@ -84,7 +85,7 @@ Problems we ran into while building and testing it, and how each was fixed.
 | The PC couldn't install the app or copy songs ("unauthorized") | The phone hadn't trusted the PC yet. Unlock it, tick **Always allow from this computer** on the **Allow USB debugging?** prompt, then tap **Allow**. If no prompt shows, re-plug the cable. |
 | Songs copied over USB debugging (adb) didn't show in the game | Files sent that way belong to the USB connection, not the app. The install script now makes them readable. Songs copied with normal **File transfer** work as they are (tested). |
 | Some songs with very long names wouldn't copy | Windows' 260-character path limit. The script sends those through a short temporary copy. |
-| All the music came to 25.7 GB, too big for the phone | The phone now gets at most **50 songs per theme** (a theme with room for all its songs, like Lekker Local, keeps every one), re-encoded as 20 kbps mono Opus, with talking and silence cut out. That's about **1 GB** for about 1,800 songs. The PC keeps every original. |
+| All the music came to 25.7 GB, too big for the phone | The phone now gets at most **50 songs per theme** (a theme with room for all its songs, like the Lekker Afrikaans ones, keeps every one), re-encoded as 20 kbps mono Opus, with talking and silence cut out. That's about **1 GB** for about 1,900 songs. The PC keeps every original. |
 | The copy to the phone stopped partway | The adb connection stalled during a long copy. The script now restarts it and carries on; running it again also skips songs already on the phone. |
 | Old songs stayed on the phone after the song list changed | The removal step lost its quote marks on the way to the phone, so names with spaces weren't deleted. It now runs as a small script on the phone. |
 | Messy song names, like "Artist - Title (Official 4K Video)" | The game reads each song's title, artist and album tags and recognises artists it knows. It also leaves out hour-long mixes, vlogs and quiz videos. |
